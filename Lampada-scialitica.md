@@ -5,15 +5,15 @@
 |Produttore| Trumpf Medical|
 |Sito produttore|https://www.trumpfmedical.com/trulight5000|
 |Modello|Trulight 5000|
-|Scheda tecnica||
-|Manuale||
+|Scheda tecnica|https://www.trumpfmedical.com/globalassets/pdf/brochures/en/2070344_trulight5000_en_lr.pdf|
+|Manuale|https://www.medwrench.com/documents/view/15411/trumpf-trulight-5000-trumpfinstruction-manual|
 |Periodicità manutenzione ordinaria|Giornaliera|
 |Periodicità manutenzione programmata|Annuale|
 |Data manutenzione programmata|18 Luglio 20|
 |Periodicità verifiche elettriche|Annuale|
 |Data verifiche elettriche|07 Gennaio 20|
 |Periodicità controlli funzionali attività|Annuale|
-|Certificazione di conformità||
+|Certificazione di conformità|https://www.trumpfmedical.com/globalassets/pdf/brochures/en/2070344_trulight5000_en_lr.pdf|
 |Voltaggio|120V|
 |Frequenza|50-60Hz|
 |Modulo elettrico interno|No|
