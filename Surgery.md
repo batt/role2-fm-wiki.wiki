@@ -1,4 +1,4 @@
-Surface: 40m^2
-Temperature: 26°C
-Humidity: 70%
+ - Surface: 40m^2
+ - Temperature: 26°C
+ - Humidity: 70%
 
