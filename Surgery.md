@@ -3,7 +3,7 @@
  - Superficie: 40m^2
  - Temperatura: 26°C
  - Umidità: 70%
- - [Disegni esecutivi locale](https://github.com/batt/role2-fm-wiki/blob/main/DISEGNI%20ESECUTIVI%20SURGERY.pdf)
+ - [Disegni esecutivi locale](https://github.com/batt/role2-fm-wiki/blob/main/DISEGNI%20ESECUTIVI%20SURGERY.pdf) 
 
 ## Elenco attrezzature locale
 |WBS|Attrezzatura|Conteggio|
